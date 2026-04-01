@@ -1,0 +1,7 @@
+Analyze the following stock market query and provide a detailed report:
+
+
+
+{{query}}
+
+Please include the moving average, your recommendation, and a brief explanation of your analysis.

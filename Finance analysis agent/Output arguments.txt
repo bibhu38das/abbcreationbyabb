@@ -1,0 +1,55 @@
+{
+
+ "type": "object",
+
+ "required": [
+
+   "symbol",
+
+   "moving_average",
+
+   "recommendation",
+
+   "analysis"
+
+ ],
+
+ "properties": {
+
+   "symbol": {
+
+     "type": "string",
+
+     "description": "The analyzed stock symbol"
+
+   },
+
+   "moving_average": {
+
+     "type": "number",
+
+     "description": "The calculated moving average"
+
+   },
+
+   "recommendation": {
+
+     "type": "string",
+
+     "description": "Buy or Hold recommendation"
+
+   },
+
+   "analysis": {
+
+     "type": "string",
+
+     "description": "Detailed analysis report"
+
+   }
+
+ },
+
+ "title": "Outputs"
+
+}
